@@ -10,7 +10,6 @@
     <a href="https://www.linkedin.com/in/arpan-dey-web47"><img src="https://img.shields.io/badge/LinkedIn-Arpan_Dey-0A66C2?style=flat-square&logo=linkedin" /></a>
     <a href="https://arpandeyweb.vercel.app"><img src="https://img.shields.io/badge/Portfolio-arpandeyweb.vercel.app-000000?style=flat-square&logo=vercel" /></a>
     <a href="https://drive.google.com/file/d/16FGIZM6QzRZP_K61xrrluJbgjxuYAIGF/view"><img src="https://img.shields.io/badge/Resume-PDF-red?style=flat-square&logo=googledrive" /></a>
-    <a href="https://x.com/arpandeyweb"><img src="https://img.shields.io/badge/Twitter-@arpandeyweb-1DA1F2?style=flat-square&logo=x" /></a>
   </p>
 </div>
 
@@ -20,26 +19,27 @@ I keep a strong focus on writing clean, maintainable code that can grow with the
 
 ---
 
-## 💻 Tech Stack
+<h2 align="center">💻 Tech Stack</h2>
 
-<div align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,redux,tailwind,bootstrap,nodejs,express,nest,mongodb,postgres,prisma,firebase,git,github,docker,linux,postman,figma,xd,vercel" />
+<div align="">
+  <img src="https://skillicons.dev/icons?i=ts,js,nodejs,express,nest,postgres,mongodb,prisma,redis,react,nextjs,redux,tailwind,aws,docker,nginx,vercel,git,github,postman,figma,jest" />
 </div>
 
 <br/>
 
 | Layer | Technologies |
 |---|---|
-| **Languages** | JavaScript (ES6+), TypeScript |
-| **Frontend** | React.js, Next.js, Redux Toolkit, TanStack Query, Tailwind CSS, Shadcn/ui, Zod |
-| **Backend** | Node.js, Express.js, NestJS |
-| **Databases** | PostgreSQL (Prisma ORM), MongoDB (Mongoose ODM) |
-| **Auth & Payments** | JWT, Better Auth, Firebase, Stripe |
-| **Tools & Platforms** | Git, GitHub, Figma, Vercel, Postman, VS Code |
+| **Languages** | TypeScript, JavaScript (ES6+) |
+| **Backend** | Node.js, NestJS, Express.js, REST APIs, JWT Authentication, RBAC, WebSockets |
+| **Databases** | PostgreSQL, MongoDB, Prisma, Mongoose, Redis |
+| **Frontend** | React.js, Next.js, TanStack Query, Redux Toolkit, Tailwind CSS, shadcn/ui, Zod |
+| **Cloud & DevOps** | AWS (EC2, S3, RDS), Docker, Nginx, PM2, Vercel |
+| **Tools** | Git, GitHub, Postman, Figma |
+| **Testing & Validation** | Jest, API testing |
 
 ---
 
-## Projects
+<h2 align="center">🚀 Projects</h2>
 
 ### 🎓 [LearnHub](https://github.com/Arpan-Dey-Web/learnhub-client): Learning Platform · [Live Demo](https://skillbridge-client-app.vercel.app/)
 
@@ -61,8 +61,9 @@ Stock validation and self-purchase prevention are enforced server-side, not just
 
 ---
 
+<h2 align="center">⚡ GitHub Activity</h2>
+
 <div align="center">
-<h2><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/High%20Voltage.png" width="34" alt=""/> GitHub activity</h2>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=arpandey47&hide_border=true&background=00000000&ring=70A5FD&fire=70A5FD&currStreakLabel=70A5FD&currStreakNum=E6EDF3&sideNums=E6EDF3&sideLabels=8B949E&dates=8B949E&stroke=30363D">
   <img alt="GitHub streak" src="https://streak-stats.demolab.com/?user=arpandey47&hide_border=true&background=00000000&ring=70A5FD&fire=70A5FD&currStreakLabel=70A5FD&currStreakNum=1F2328&sideNums=1F2328&sideLabels=57606A&dates=57606A&stroke=D0D7DE">
