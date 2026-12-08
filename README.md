@@ -13,9 +13,9 @@
   </p>
 </div>
 
-A Full-Stack Developer from Bangladesh. Since early 2025 I've been turning ideas into working products, from designing the database schema to shipping the final UI. My focus isn't just making things look right; it's making sure the logic underneath actually holds up under real usage.
+I'm a Full-Stack Developer from Bangladesh with 6 months of professional internship experience, where I contributed to building real-world applications, developing backend services, and implementing features across web and mobile platforms. Since early 2025, I've been continuously building and improving my skills through hands-on projects and professional development.
 
-I keep a strong focus on writing clean, maintainable code that can grow with the project and the team. I try to solve real-world problems and build solutions that users actually need. I have a solid foundation in JavaScript and TypeScript, and I'm proficient with React, Next.js, Node.js, and databases like PostgreSQL and MongoDB, along with experience in auth systems, payment integrations, and deploying to platforms like Vercel.
+My primary focus is backend development and system design, with experience in JavaScript, TypeScript, Node.js, NestJS, React, and Next.js. I work with PostgreSQL and MongoDB, build REST APIs, implement authentication and authorization systems, integrate payment solutions, and work with cloud infrastructure and deployment. I value clean architecture, maintainable code, and practical solutions that address real-world problems.
 
 ---
 
