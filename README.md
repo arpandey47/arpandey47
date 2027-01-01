@@ -22,14 +22,14 @@ My primary focus is backend development and system design, with experience in Ja
 <h2 align="center">💻 Tech Stack</h2>
 
 <div align="">
-  <img src="https://skillicons.dev/icons?i=ts,js,nodejs,express,nest,postgres,mongodb,prisma,redis,react,nextjs,redux,tailwind,aws,docker,nginx,vercel,git,github,postman,figma,jest" />
+  <img src="https://skillicons.dev/icons?i=ts,js,c,cpp,nodejs,express,nest,postgres,mongodb,prisma,redis,react,nextjs,redux,tailwind,aws,docker,nginx,vercel,git,github,postman,figma,jest" />
 </div>
 
 <br/>
 
 | Layer | Technologies |
 |---|---|
-| **Languages** | TypeScript, JavaScript (ES6+) |
+| **Languages** | TypeScript, JavaScript (ES6+), C, C++ |
 | **Backend** | Node.js, NestJS, Express.js, REST APIs, JWT Authentication, RBAC, WebSockets |
 | **Databases** | PostgreSQL, MongoDB, Prisma, Mongoose, Redis |
 | **Frontend** | React.js, Next.js, TanStack Query, Redux Toolkit, Tailwind CSS, shadcn/ui, Zod |
